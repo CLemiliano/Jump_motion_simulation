@@ -1,3 +1,9 @@
 # Jump_motion_simulation
-Simulate the SASSA quadruped leg during a vertical jump movement.
-Plot the values of it caracteristics during the jump (leg position, speed..., motors position, speed...)
+
+This work is part of my BUT3 internship at LAAS-CNRS.
+
+The objective was to simulate the trajectory of a single leg of the SASSA quadruped, during a vertical jump movement.
+
+You can also find the explanations and formulas that I made as part of one of my tasks.
+These files are presentations of calculations to be verified; they may therefore contain errors.
+
